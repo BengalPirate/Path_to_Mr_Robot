@@ -556,3 +556,7 @@ In all actuality if you have laser focus and motivation you might be able to spe
     [] Red Team Field Manual (RTFM) - Clark & Downer
     [] Blue Team Field Manual (BTFM) - Clark & Miller
     [] Operator Handbook - Netmux
+
+
+    etc
+    https://www.udemy.com/course/gsm-gprs-ss7-edge-masterclass/?fbclid=PAaWdyZAWfqC9leHRuA2FlbQEwAHBkb2YEYWRpZAAAL-Ll_5OUc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnaQuBdfwa4XHa4aaJiFY2Lb3mi-VrZ_-uG-gh-VRN152_nAs9_NhraFwYzH4_aem_-J3w5n8-i61aj8qElykpdQ&media_type=image&utm_audience=mx&utm_campaign=NEW-FB-PROS-DPA-Evergreen-USA-Smartly-EN-Static&utm_campaign_id=52651566675292&utm_content=_._pd_6341477_._&utm_id=52651566675292&utm_medium=paid-social&utm_source=meta&utm_tactic=dpa&utm_term=_._ag_US_interest_audience_business_._ad_52651567543892_._&couponCode=PMNVD1525
